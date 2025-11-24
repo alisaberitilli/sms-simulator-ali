@@ -1,0 +1,5 @@
+{
+  "to": "+1234567890",
+  "from": "TestApp",
+  "body": "This is a test message from SMS Simulator"
+}
